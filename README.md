@@ -1,4 +1,4 @@
-# skill-repos
+# yr-skills
 
 我的 AI Skill 仓库总览。这里不存放 skill 本体，只做索引：每个仓库一条，点进去看详情、按说明安装。
 
